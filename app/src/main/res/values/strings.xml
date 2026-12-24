@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">Adinkra_List</string>
+    <string name="top_bar_title">Adinkra Symbols</string>
+    <string name="top_bar_subtitle">62 Traditional Akan Symbols</string>
+    <string name="search_placeholder">Search symbols, numbers, or meanings…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="doc_title">Adinkra Symbols &amp; Meanings</string>
+    <string name="doc_source_label">Source: adinkrasymbols.org</string>
+    <string name="doc_intro_p1">Adinkra are visual symbols with historical and philosophical significance originally printed on cloth which royals wore to important ceremonies. Originating from the Gyaman people of Ghana and la Côte d’Ivoire, the symbols have assumed global importance and are now found in logos, clothes, furniture, sculpture, earthenware pots, and many others.</string>
+    <string name="doc_intro_p2">Saturated with meaning, these symbols have come to symbolize the richness of Akan culture and serve as a shorthand for communicating deep truths in visual form. As an example, the fact that most universities in Ghana use at least one Adinkra symbol in their logo demonstrates the gravitas their use has come to symbolize.</string>
+    <string name="doc_list_heading">List of Adinkra Symbols with Meanings</string>
+    <string name="intro_expand">Read full introduction</string>
+    <string name="intro_collapse">Show less</string>
+    <string name="results_count_format">%1$d of %2$d symbols</string>
+    <string name="empty_search_title">No matching symbols</string>
+    <string name="empty_search_subtitle">Try searching by symbol name like “Sankofa”, a number like “1”, or a theme such as “wisdom” or “unity”.</string>
+    <string name="reset_search_button">Show all symbols</string>
+    <string name="symbol_image_desc">%1$s Adinkra symbol</string>
+    <string name="previous_symbol">Previous symbol</string>
+    <string name="next_symbol">Next symbol</string>
+    <string name="close_detail">Close detail</string>
 </resources>

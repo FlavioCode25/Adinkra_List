@@ -7,6 +7,5 @@ data class AdinkraSymbol(
     val name: String,
     val proverb: String,
     val meaning: String,
-    @DrawableRes val symbolRes: Int,
-
+    @param:DrawableRes val symbolRes: Int,
 )

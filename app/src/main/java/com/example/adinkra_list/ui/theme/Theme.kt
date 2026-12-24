@@ -1,6 +1,5 @@
 package com.example.adinkra_list.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -12,40 +11,62 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
+    primary = TerracottaPrimaryDark,
+    onPrimary = TerracottaOnPrimaryDark,
+    primaryContainer = TerracottaContainerDark,
+    onPrimaryContainer = TerracottaOnContainerDark,
+    secondary = OchreSecondaryDark,
+    onSecondary = OchreOnSecondaryDark,
+    secondaryContainer = OchreContainerDark,
+    onSecondaryContainer = OchreOnContainerDark,
+    tertiary = ForestTertiaryDark,
+    onTertiary = ForestOnTertiaryDark,
+    tertiaryContainer = ForestContainerDark,
+    onTertiaryContainer = ForestOnContainerDark,
+    background = EbonyBackgroundDark,
+    onBackground = BoneOnSurfaceDark,
+    surface = EspressoSurfaceDark,
+    onSurface = BoneOnSurfaceDark,
+    surfaceVariant = UmberSurfaceVariantDark,
+    onSurfaceVariant = SandOnSurfaceVariantDark,
+    outline = WarmOutlineDark,
+    outlineVariant = WarmOutlineDark,
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+    primary = TerracottaPrimary,
+    onPrimary = TerracottaOnPrimary,
+    primaryContainer = TerracottaContainer,
+    onPrimaryContainer = TerracottaOnContainer,
+    secondary = OchreSecondary,
+    onSecondary = OchreOnSecondary,
+    secondaryContainer = OchreContainer,
+    onSecondaryContainer = OchreOnContainer,
+    tertiary = ForestTertiary,
+    onTertiary = ForestOnTertiary,
+    tertiaryContainer = ForestContainer,
+    onTertiaryContainer = ForestOnContainer,
+    background = ClothBackgroundLight,
+    onBackground = InkOnSurfaceLight,
+    surface = LinenSurfaceLight,
+    onSurface = InkOnSurfaceLight,
+    surfaceVariant = SandstoneSurfaceVariantLight,
+    onSurfaceVariant = UmberOnSurfaceVariantLight,
+    outline = WarmOutlineLight,
+    outlineVariant = WarmOutlineLight,
 )
 
 @Composable
-fun Adinkra_ListTheme(
+fun AdinkraTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
-    content: @Composable () -> Unit
+    dynamicColor: Boolean = false,
+    content: @Composable () -> Unit,
 ) {
     val colorScheme = when {
         dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
             val context = LocalContext.current
             if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
         }
-
         darkTheme -> DarkColorScheme
         else -> LightColorScheme
     }
@@ -53,6 +74,6 @@ fun Adinkra_ListTheme(
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,
-        content = content
+        content = content,
     )
 }

@@ -30,10 +30,10 @@ class AdinkraViewModel : ViewModel() {
             allSymbols
         } else {
             allSymbols.filter { symbol ->
-                symbol.name.contains(trimmed, ignoreCase = true) ||
-                        symbol.meaning.contains(trimmed, ignoreCase = true) ||
-                        symbol.number.toString() == trimmed ||
-                        "#${symbol.number}".contains(trimmed, ignoreCase = true)
+                (symbol.name.contains(trimmed, ignoreCase = true)) ||
+                        (symbol.meaning.contains(trimmed, ignoreCase = true)) ||
+                        (symbol.number.toString() == trimmed) ||
+                        ("#${symbol.number}".contains(trimmed, ignoreCase = true))
             }
         }
         _uiState.update {
@@ -73,7 +73,7 @@ class AdinkraViewModel : ViewModel() {
         val current = _uiState.value.selectedSymbol ?: return
         val list = _uiState.value.filteredSymbols
         val idx = list.indexOfFirst { it.number == current.number }
-        if (idx in 0 until list.lastIndex) {
+        if (idx in (0 until list.lastIndex)) {
             _uiState.update { it.copy(selectedSymbol = list[idx + 1]) }
         }
     }
